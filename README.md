@@ -6,7 +6,7 @@ I'm Roxy, and I'm a fan of IT.
 
 ## Languages
 
-![Java](https://img.shields.io/badge/Java-ED8B00?logo=java&logoColor=000000&style=flat-square)
+![Java](https://img.shields.io/badge/Java-ED8B00?logo=coffeescript&logoColor=000000&style=flat-square)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white&style=flat-square)
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white&style=flat-square)
 ![C](https://img.shields.io/badge/C-A8B9CC?logo=c&logoColor=black&style=flat-square)
@@ -21,10 +21,10 @@ I'm Roxy, and I'm a fan of IT.
 
 ## Projects (WIP 🚧)
 
-[![ETA-Front](https://github-readme-stats.vercel.app/api/pin/?username=RainxButterfly&repo=ETA-Front&theme=dark&bg_color=1a1b27&title_color=6DB33F&text_color=c9d1d9&icon_color=6DB33F)](https://github.com/RainxButterfly/ETA-Front)
+[![ETA-Front](https://img.shields.io/badge/ETA--Front-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/RainxButterfly/ETA-Front)
 
 ## Learning & Practice
 
-[![data-structures-and-algorithms-java](https://github-readme-stats.vercel.app/api/pin/?username=RainxButterfly&repo=data-structures-and-algorithms-java&theme=dark&bg_color=1a1b27&title_color=ED8B00&text_color=c9d1d9&icon_color=ED8B00)](https://github.com/RainxButterfly/data-structures-and-algorithms-java)
+[![data-structures-and-algorithms-java](https://img.shields.io/badge/data--structures--and--algorithms--java-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/RainxButterfly/data-structures-and-algorithms-java)
 
 > 🚧 Currently working on ETA-Front and algorithm practice.

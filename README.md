@@ -19,8 +19,8 @@ I'm Roxy, and I'm a fan of IT.
 ![Spring AI](https://img.shields.io/badge/Spring%20AI-6DB33F?logo=spring&logoColor=white&style=flat-square)
 ![Vue](https://img.shields.io/badge/Vue-4FC08D?logo=vue.js&logoColor=white&style=flat-square)
 ![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black&style=flat-square)
-![LangChain](https://img.shields.io/badge/LangChain-121212?logo=langchain&logoColor=white&style=flat-square)
-![LangGraph](https://img.shields.io/badge/LangGraph-121212?logo=langchain&logoColor=white&style=flat-square)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?logo=langchain&logoColor=white&style=flat-square)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?logo=langgraph&logoColor=white&style=flat-square)
 
 ## Projects (WIP 🚧)
 

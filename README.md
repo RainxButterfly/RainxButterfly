@@ -25,9 +25,6 @@ I'm Roxy, and I'm a fan of IT.
 ## Projects (WIP 🚧)
 
 [![ETA-Front](https://img.shields.io/badge/ETA--Front-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/RainxButterfly/ETA-Front)
+[![eta-local-server](https://img.shields.io/badge/eta--local--server-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/RainxButterfly/eta-local-server)
 
-## Learning & Practice
-
-[![data-structures-and-algorithms-java](https://img.shields.io/badge/data--structures--and--algorithms--java-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/RainxButterfly/data-structures-and-algorithms-java)
-
-> 🚧 Currently working on ETA-Front and algorithm practice.
+> Building ETA — a local-first student-teacher productivity desktop app.
